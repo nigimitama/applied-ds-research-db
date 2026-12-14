@@ -1,0 +1,20 @@
+- id: gxs-bank
+  name: GXS Bank
+  aliases:
+  - GXS Bank Pte. Ltd.
+  country: SG
+  industry: Finance
+- id: sk-telecom
+  name: SK Telecom
+  aliases:
+  - SK텔레콤
+  - SKT
+  country: KR
+  industry: Telecom
+- id: 51job
+  name: 51job
+  aliases:
+  - 51job, Inc.
+  - 前程无忧
+  country: CN
+  industry: HR

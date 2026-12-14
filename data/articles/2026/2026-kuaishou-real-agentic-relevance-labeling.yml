@@ -1,0 +1,35 @@
+id: 2026-kuaishou-real-agentic-relevance-labeling
+url: https://arxiv.org/abs/2612.03806
+title: 'REAL: A Rubric- and Evidence-driven Agentic Labeling Framework for Search Relevance'
+title_ja: 'REAL: 検索関連性のための評価基準と根拠に基づくエージェント型ラベリング'
+published: '2026-12-02'
+collected: '2026-12-06'
+companies:
+- kuaishou
+collab_academia: true
+source:
+  type: preprint
+  venue: arXiv
+evidence: preprint
+lang: en
+summary_ja: 検索広告の関連性モデル用の学習ラベルを、複数のLLMエージェントで作る枠組みREALを提案した。根拠の収集、判定、再審査、評価基準の更新を一連の流れにまとめ、生成したラベルで学習したモデルをKuaishouの検索広告のA/Bテストで検証している。
+problem: 関連性のラベル付けには動画の視聴や検索意図の調査が必要で、人手では高コストかつ判断が揺れやすい。既存のLLMによる手法は工程の一部だけを扱い、根拠の不足、境界事例の見直し、評価基準の改善に十分対応できていなかった。
+approach: 分析エージェントが外部知識を使ってクエリの意図と動画の内容を補い、判定エージェントがラベルを決める。確信度が低い事例は、別のラベルが成り立つかを反実仮想的に検証して見直す。さらに誤りの傾向から評価基準の改訂案を作り、評価を通ったものだけを次回以降に反映する。生成ラベルは教師モデルの追加学習に使い、オンラインのBERTへ蒸留する。
+result: 11日間のオンラインA/Bテストで広告収益が1.11%増加し、上位8件の不適合率(人手評価)が3ポイント低下。1日約5万件のラベルを生成し、人手チームの約10倍。4つのデータセットで、最良の既存手法に対し精度が最大10.7ポイント向上。
+tags:
+  task:
+  - search-ranking
+  - ad-optimization
+  - data-quality
+  domain:
+  - advertising
+  - media
+  method:
+  - llm
+  - active-learning
+  - model-compression
+  data_type:
+  - text
+  - video
+has_online_experiment: true
+confidence: 0.9

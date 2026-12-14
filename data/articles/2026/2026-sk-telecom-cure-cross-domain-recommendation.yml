@@ -1,0 +1,33 @@
+id: 2026-sk-telecom-cure-cross-domain-recommendation
+url: https://arxiv.org/abs/2612.04785
+title: 'CURE: Coupled User-Grouped Reinforcement Learning for Cross-Domain Recommendation with Non-Overlapping Users'
+title_ja: 'CURE: 重複ユーザーのいないクロスドメイン推薦のためのユーザー単位結合型強化学習'
+published: '2026-12-03'
+collected: '2026-12-06'
+companies:
+- sk-telecom
+collab_academia: true
+source:
+  type: preprint
+  venue: arXiv
+evidence: preprint
+lang: en
+summary_ja: サービス間でユーザーが重ならない状況でのクロスドメイン推薦に、LLMベースの推薦モデルを適用した。エージェント群で擬似的な教師データを合成し、強化学習手法CUREで学習したモデルを本番環境のA/Bテストで検証している。
+problem: 複数サービスを持つ事業者ではクロスセルのための推薦が重要だが、サービス間のユーザー重複は少なく、データ共有にも制約がある。そのため、あるサービスの履歴から別サービスの商品を薦めるための正解データがほとんど得られない。
+approach: まず複数エージェントのパイプラインで、元サービスの履歴から対象サービスの商品と推薦理由を合成する。次にGRPOを改変したCUREで小型LLM(Gemma-3-4B-it)を学習する。同じユーザーのドメイン内サンプル(実データ)とドメイン間サンプル(合成)の報酬をまとめて正規化し、ノイズの多い合成データによる更新を信頼できる信号で補正する。重い合成処理はオフラインに限定し、配信には小型モデルだけを使う。
+result: 2025年8〜12月のオンラインA/Bテストで、CTRは14.07%(従来の機械学習モデルは9.04%で、相対56%の向上)。素のGRPOで学習したLLM推薦に対しても9.24%の向上と報告。公開データ(Amazon Reviews、MovieLens)でも概ね既存手法を上回った。
+tags:
+  task:
+  - recommendation
+  domain:
+  - telecom
+  - e-commerce
+  method:
+  - llm
+  - reinforcement-learning
+  - fine-tuning
+  data_type:
+  - log
+  - text
+has_online_experiment: true
+confidence: 0.8

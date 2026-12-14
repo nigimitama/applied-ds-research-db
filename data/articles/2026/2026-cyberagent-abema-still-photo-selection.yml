@@ -1,0 +1,29 @@
+id: 2026-cyberagent-abema-still-photo-selection
+url: https://developers.cyberagent.co.jp/blog/archives/67734/
+image: "https://developers.cyberagent.co.jp/blog/wp-content/themes/onepress-child/assets/images/og/og.png"
+title: 数千枚のスチール写真選定を AI で支援する ―― 番組制作の現場での試行錯誤
+published: '2026-12-03'
+collected: '2026-12-06'
+companies:
+- cyberagent
+source:
+  type: techblog
+  venue: CyberAgent Developers Blog
+evidence: blog
+lang: ja
+summary_ja: ABEMAの番組制作で、1話あたり1,000枚以上になることもあるスチール写真の選定を支援する社内ツールを開発した。出演者の特定、写りの採点、似た写真のグルーピングをマルチモーダルLLMが行い、採否は人が決める。複数の番組で試用しながら改善を続けている。
+problem: 写真の仕分け、使えない写真の除外、連写からの選択などに、担当者1人で1話あたり数時間かかっていた。番組ごとに良い写真の基準が異なるため、共通の点数だけでは切り捨てられない。また、負担の中心は判断よりもファイル操作にあった。
+approach: 写真から人物を検出して切り出し、出演者の参照画像とともにGeminiへ渡して照合する。顔だけでなく全身を使い、複数の写真をPDFにまとめて前後関係も手がかりにする。似た構図の判定では、番号付きの写真を最大20枚並べた1枚の画像を渡して比較させる。採点は5段階で、番組ごとに評価プロンプトを追記できる。スコアは並べ替えと絞り込みにだけ使い、話数の振り分けと採否は人が担う。
+result: ドラマ担当の利用者から、体感ベースで1話あたり数時間短縮したとの評価。短縮の主因はAIの判定よりも、フォルダ分けの手作業がなくなったことと説明している。
+tags:
+  task:
+  - image-recognition
+  - classification
+  domain:
+  - media
+  method:
+  - llm
+  - multimodal
+  data_type:
+  - image
+confidence: 0.85

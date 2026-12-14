@@ -1,0 +1,31 @@
+id: 2026-meta-long-memory-search-ads
+url: https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/
+image: "https://engineering.fb.com/wp-content/uploads/2026/12/Meta-Long-Memory-Search-Modeling.png"
+title: 'Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling'
+title_ja: 'Meta Long Memory Search Modeling: 広告推薦モデルにおける長期履歴コンテキストの拡張'
+published: '2026-12-04'
+collected: '2026-12-06'
+companies:
+- meta
+source:
+  type: techblog
+  venue: Engineering at Meta
+evidence: blog
+lang: en
+summary_ja: 広告ランキングで使う行動履歴を長期化するため、履歴を検索対象の文書群、広告リクエストをクエリとみなすRAG型の検索機構を導入した。関連度と多様性を両立して少数の履歴を選び、2025年から主要な広告ランキングモデルの本番で使っている。
+problem: 直近N件だけを使う従来方式では、季節性や長い検討期間などの長期的な信号が失われる。一方で全履歴を使うと、保存・配信・計算のコストが履歴長に応じて増え、リアルタイムのランキングでは許容できない。直近データで学習を続けるモデルが古いパターンを忘れる問題もある。
+approach: 履歴を時間と話題で区切って索引化し、リクエストごとのクエリで検索する。選択にはMaximal Marginal Relevanceを使い、似た履歴ばかりが選ばれることを防ぐ。週単位のチャンク化、表現の量子化、ベクトルDBでの近傍探索、事前の非同期処理で遅延を抑える。検索結果は、推論時の追加特徴(埋め込み)と、忘却対策として再学習に回す学習データの両方に使う。
+result: Facebook FeedとReelsの広告でクリック率1%向上、コンバージョン率1.2%向上。履歴を線形に伸ばす場合と比べて計算効率は5〜10倍と報告。
+tags:
+  task:
+  - ad-optimization
+  - recommendation
+  domain:
+  - advertising
+  - social
+  method:
+  - embedding
+  - vector-search
+  data_type:
+  - log
+confidence: 0.9
