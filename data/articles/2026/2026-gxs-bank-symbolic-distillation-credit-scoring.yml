@@ -1,0 +1,30 @@
+id: 2026-gxs-bank-symbolic-distillation-credit-scoring
+url: https://arxiv.org/abs/2612.05081
+title: Symbolic Knowledge Distillation for Auditable Credit Scoring at GXS Bank
+title_ja: GXS Bankにおける監査可能な与信スコアリングのための記号的知識蒸留
+published: '2026-12-03'
+collected: '2026-12-06'
+companies:
+- gxs-bank
+collab_academia: true
+source:
+  type: preprint
+  venue: arXiv
+evidence: preprint
+lang: en
+summary_ja: 信用情報の少ない自営業者向けの与信モデルを、LightGBMの教師モデルから記号回帰で短い数式へ蒸留するTRACE-SRを開発した。選ばれた式は銀行の本番環境で4か月間シャドー運用され、与信判断には影響を与えずに運用要件を検証している。
+problem: 高性能なブラックボックスモデルは多様な審査データから複雑な関係を学べるが、銀行にはスコア計算そのものを点検・再現でき、既存の判定システムに組み込めることが求められる。SHAPなどの事後説明は管理対象を増やすだけで、計算ロジック自体は見えないままになる。信用履歴が薄い申込者では、代替データが疎で時間的に不安定なことも難点となる。
+approach: 200超の候補変数を情報価値・相関・安定性で約40に絞り、過学習を抑えて調整したLightGBMを教師とする。そのソフトロジットを目標に、データ区分ごとに四則演算のみの記号回帰(PySR)で式を探索し、組み合わせる。項数の上限、時間的安定性、特徴量の効果の向きを制約とし、専門家の確認を経て候補を選ぶ。
+result: 14項の式で期間外AUC 0.769(教師は0.801、ロジスティック回帰は0.749)。4か月のシャドー運用では、カバレッジ・遅延・再現性・スコア安定性の事前基準をすべて満たした。実際の与信判断への利用は、成熟した返済結果での検証と承認の後とされている。
+tags:
+  task:
+  - risk-scoring
+  domain:
+  - finance
+  method:
+  - explainable-ai
+  - gradient-boosting
+  - model-compression
+  data_type:
+  - tabular
+confidence: 0.85

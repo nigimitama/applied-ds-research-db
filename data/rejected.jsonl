@@ -3313,3 +3313,46 @@
 {"url": "https://arxiv.org/abs/2611.15572v1", "reason": "no-company-author: 独立研究者・実運用なし", "date": "2026-11-16"}
 {"url": "https://arxiv.org/abs/2611.15434v1", "reason": "no-real-world-application: 公開データ(KuaiRand/Avito)のみでの評価で、自社運用の記述なし", "date": "2026-11-16"}
 {"url": "https://arxiv.org/abs/2611.15268v1", "reason": "no-real-world-application: ベンチマーク(τ²-bench)での評価のみ", "date": "2026-11-16"}
+{"url": "https://arxiv.org/abs/2612.06306v1", "reason": "no-company-author: arXiv HTML版の著者所属に企業が見当たらない(自動判定)", "date": "2026-12-06"}
+{"url": "https://arxiv.org/abs/2612.06302v1", "reason": "no-company-author: arXiv HTML版の著者所属に企業が見当たらない(自動判定)", "date": "2026-12-06"}
+{"url": "https://arxiv.org/abs/2612.06148v1", "reason": "no-company-author: arXiv HTML版の著者所属に企業が見当たらない(自動判定)", "date": "2026-12-06"}
+{"url": "https://arxiv.org/abs/2612.05991v1", "reason": "no-company-author: arXiv HTML版の著者所属に企業が見当たらない(自動判定)", "date": "2026-12-06"}
+{"url": "https://arxiv.org/abs/2612.05470v1", "reason": "no-company-author: arXiv HTML版の著者所属に企業が見当たらない(自動判定)", "date": "2026-12-06"}
+{"url": "https://arxiv.org/abs/2612.04913v1", "reason": "no-company-author: arXiv HTML版の著者所属に企業が見当たらない(自動判定)", "date": "2026-12-06"}
+{"url": "https://arxiv.org/abs/2612.04885v1", "reason": "no-company-author: arXiv HTML版の著者所属に企業が見当たらない(自動判定)", "date": "2026-12-06"}
+{"url": "https://arxiv.org/abs/2612.04280v1", "reason": "no-company-author: arXiv HTML版の著者所属に企業が見当たらない(自動判定)", "date": "2026-12-06"}
+{"url": "https://arxiv.org/abs/2612.04210v2", "reason": "no-company-author: arXiv HTML版の著者所属に企業が見当たらない(自動判定)", "date": "2026-12-06"}
+{"url": "https://arxiv.org/abs/2612.03945v1", "reason": "no-company-author: arXiv HTML版の著者所属に企業が見当たらない(自動判定)", "date": "2026-12-06"}
+{"url": "https://developers.cyberagent.co.jp/blog/archives/67785/", "reason": "off-topic: 広告配信マイクロサービスの統合と性能改善で、ML・データ分析が主題でない", "date": "2026-12-06"}
+{"url": "https://developers.cyberagent.co.jp/blog/archives/67683/", "reason": "off-topic: PM向け社内情報をNotionに集約しAIから参照させる取り組みの紹介で、ML・データ分析が主題でない", "date": "2026-12-06"}
+{"url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/", "reason": "no-real-world-application: 推論モデルの事後学習の損失関数の研究。実サービスへの適用がない", "date": "2026-12-06"}
+{"url": "https://arxiv.org/abs/2612.06309v1", "reason": "no-real-world-application: 量子リザバー計算のシミュレーション研究。実業務への適用がない", "date": "2026-12-06"}
+{"url": "https://arxiv.org/abs/2612.06305v1", "reason": "no-real-world-application: 量子回路のノイズモデル学習の研究。実業務への適用がない", "date": "2026-12-06"}
+{"url": "https://arxiv.org/abs/2612.06239v1", "reason": "no-company-author: 著者所属がルンド大学のみ", "date": "2026-12-06"}
+{"url": "https://arxiv.org/abs/2612.05764v1", "reason": "no-company-author: 著者所属がカールスルーエ工科大学のみ", "date": "2026-12-06"}
+{"url": "https://arxiv.org/abs/2612.05657v1", "reason": "no-real-world-application: コーディングエージェントのハーネスを公開ベンチマークで比較した研究", "date": "2026-12-06"}
+{"url": "https://arxiv.org/abs/2612.05654v1", "reason": "no-real-world-application: GPUカーネルの形式検証の研究。データサイエンスの業務適用ではない", "date": "2026-12-06"}
+{"url": "https://arxiv.org/abs/2612.05567v1", "reason": "no-company-author: 著者所属が大学・公的研究機関のみ", "date": "2026-12-06"}
+{"url": "https://arxiv.org/abs/2612.05551v1", "reason": "no-real-world-application: 密検索のスケーリング則の研究。実サービスへの適用が書かれていない", "date": "2026-12-06"}
+{"url": "https://arxiv.org/abs/2612.05509v1", "reason": "no-real-world-application: 公開文献と自作ベンチマークでの評価のみで、実運用への適用が書かれていない", "date": "2026-12-06"}
+{"url": "https://arxiv.org/abs/2612.05434v1", "reason": "no-company-author: 著者所属が大学のみ", "date": "2026-12-06"}
+{"url": "https://arxiv.org/abs/2612.05285v1", "reason": "no-company-author: 著者所属が大学のみ", "date": "2026-12-06"}
+{"url": "https://arxiv.org/abs/2612.05275v1", "reason": "no-real-world-application: 拡散モデルの概念消去の手法・評価手順の研究。実サービスへの適用がない", "date": "2026-12-06"}
+{"url": "https://arxiv.org/abs/2612.05231v1", "reason": "no-real-world-application: 小型言語モデルの適応手法の比較研究。実サービスへの適用がない", "date": "2026-12-06"}
+{"url": "https://arxiv.org/abs/2612.05180v1", "reason": "no-real-world-application: パラメータ効率の良いファインチューニング手法の研究。実サービスへの適用がない", "date": "2026-12-06"}
+{"url": "https://arxiv.org/abs/2612.05157v1", "reason": "no-real-world-application: Prerender.ioの顧客サイトのログによるAIクローラーの挙動調査で、自社業務への適用事例ではない(境界ケース)", "date": "2026-12-06"}
+{"url": "https://arxiv.org/abs/2612.05082v1", "reason": "no-real-world-application: AWSとHSBCの著者だが、評価は公開ベンチマーク(TSB-AD-U)のみ", "date": "2026-12-06"}
+{"url": "https://arxiv.org/abs/2612.05070v1", "reason": "no-company-author: 著者所属が大学・公的研究機関のみ", "date": "2026-12-06"}
+{"url": "https://arxiv.org/abs/2612.04835v1", "reason": "no-company-author: 著者所属がサンノゼ州立大学のみ", "date": "2026-12-06"}
+{"url": "https://developers.cyberagent.co.jp/blog/archives/67838/", "reason": "not-technical: 新卒エンジニアの働き方の紹介で、技術的な事例ではない", "date": "2026-12-06"}
+{"url": "https://developers.cyberagent.co.jp/blog/archives/67804/", "reason": "off-topic: CIのセキュリティ対策の記事で、ML・データ分析が主題でない", "date": "2026-12-06"}
+{"url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/", "reason": "not-technical: 公開モデルMedGemma 2の発表記事で、自社業務への適用事例ではない", "date": "2026-12-06"}
+{"url": "https://techblog.lycorp.co.jp/ja/20261203a", "reason": "off-topic: 社内MCP基盤の認証・ゲートウェイ設計の記事で、ML・データ分析が主題でない", "date": "2026-12-06"}
+{"url": "https://arxiv.org/abs/2612.04716v1", "reason": "no-company-author: 著者所属がソウル大学のみ", "date": "2026-12-06"}
+{"url": "https://arxiv.org/abs/2612.04686v1", "reason": "no-company-author: 著者所属がコロンビア国立大学のみ", "date": "2026-12-06"}
+{"url": "https://arxiv.org/abs/2612.04332v1", "reason": "no-real-world-application: GPU疎検索エンジンの公開ベンチマーク評価。実サービスへの適用が書かれていない", "date": "2026-12-06"}
+{"url": "https://arxiv.org/abs/2612.04281v1", "reason": "no-company-author: 著者所属がボローニャ大学のみ", "date": "2026-12-06"}
+{"url": "https://arxiv.org/abs/2612.04257v1", "reason": "no-real-world-application: 公開車両モデルのシミュレーションで学習・評価しており、論文自身がまだ実務用ツールではないと明記", "date": "2026-12-06"}
+{"url": "https://arxiv.org/abs/2612.04033v1", "reason": "no-company-author: 著者所属が大学・病院・公的研究機関のみ", "date": "2026-12-06"}
+{"url": "https://arxiv.org/abs/2612.03785v1", "reason": "no-company-author: 著者所属が沖縄科学技術大学院大学のみ", "date": "2026-12-06"}
+{"url": "https://arxiv.org/abs/2612.03624v1", "reason": "no-company-author: 著者所属が大学・天文研究機関のみ", "date": "2026-12-06"}

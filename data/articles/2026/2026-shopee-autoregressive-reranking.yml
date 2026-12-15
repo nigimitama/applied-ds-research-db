@@ -1,0 +1,31 @@
+id: 2026-shopee-autoregressive-reranking
+url: https://arxiv.org/abs/2612.04447
+title: Efficient Business-Controllable Autoregressive Re-ranking for Industrial Recommendation
+title_ja: 産業推薦のための効率的でビジネス制御可能な自己回帰型再ランキング
+published: '2026-12-02'
+collected: '2026-12-06'
+companies:
+- shopee
+collab_academia: false
+source:
+  type: preprint
+  venue: arXiv
+evidence: preprint
+lang: en
+summary_ja: Shopeeの商品詳細ページの推薦で、選択済みの商品を考慮しながら1件ずつ選ぶ自己回帰型の再ランキングを本番導入した。候補ごとのスコアを残して事業上の調整を可能にし、計算の重複を減らして低遅延で配信している。
+problem: 生成型の再ランキングは並び全体の文脈を扱えるが、順序だけを出力する方式では候補ごとのスコアがなく、事業ルールやリアルタイムの調整と組み合わせにくい。また、数百の候補を選択のたびに評価し直すため、射影と注意機構の計算が遅延の原因になる。
+approach: 事業係数や制御信号をモデルの入力とし、動的なマスクで選択の依存関係と事業上の制約を表す。複数回の予測、ルールの実行、選択を1つの静的な計算グラフにまとめ、回をまたいで変わらない射影結果を再利用する。深い層ではOff-Diagonal Transformerを使い、候補自身への注意を除いて、選択済み商品との関係に注意を集中させながら計算量を減らす。
+result: 6地域のオンラインA/Bテストで注文数が2.58〜4.66%、GMVが2.38〜5.80%増加。計算グラフの実行遅延は7.5ms未満。商品詳細ページの全地域と、インドネシアのDaily Discoverに全面導入済み。
+tags:
+  task:
+  - recommendation
+  - search-ranking
+  domain:
+  - e-commerce
+  method:
+  - transformer
+  - deep-learning
+  data_type:
+  - log
+has_online_experiment: true
+confidence: 0.9

@@ -1,0 +1,33 @@
+id: 2026-51job-small-llm-job-person-matching
+url: https://arxiv.org/abs/2612.04106
+title: 'Multi-Task Post-Training of Small Language Models for Industrial Job-Person Matching: From SFT Cold-Start to Reinforcement Learning'
+title_ja: '求人と人材のマッチングに向けた小型言語モデルのマルチタスク事後学習: SFTから強化学習まで'
+published: '2026-12-02'
+collected: '2026-12-06'
+companies:
+- 51job
+collab_academia: false
+source:
+  type: preprint
+  venue: arXiv
+evidence: preprint
+lang: en
+summary_ja: 採用プラットフォームの履歴書選考と招待ランキングに、自社運用の4Bモデルを適用した。求人要件の抽出、項目別の照合、総合判定の3タスクをSFTと強化学習で学習し、2か月のA/Bテストから、LLMの信号が効くスコア帯と職種を明らかにしている。
+problem: 外部のLLM APIは意味理解に優れるが、費用が件数に比例し、処理能力も制御できない。履歴書選考は1分以内、招待ランキングは約10分で全ペアを処理する必要があり、長い思考過程の出力は使えない。
+approach: Qwen3-4Bを基に、複数の教師LLMから蒸留したデータでSFTを行い、続いてGSPOによる強化学習で性能を高める。推論は思考過程を出力しない形に統一し、1つの基盤モデルとLoRAアダプタを3タスク・2場面で共用する。招待ランキングでは、既存の再ランキングの予測CVRが特定の範囲にある候補にだけLLMの判定を加重する。
+result: 完全一致率は要件抽出で23.0%から88.4%、項目別照合で14.2%から64.1%に向上。総合判定は約0.64で横ばい。A/Bテストでは全体の効果は有意でなく、営業・接客などの職種で採用担当の肯定的反応が相対7〜28%増、ソフトウェア開発などの職種で8〜24%減となり相殺された(職種別の結果は事後分析)。
+tags:
+  task:
+  - matching-market
+  - search-ranking
+  domain:
+  - hr
+  method:
+  - llm
+  - fine-tuning
+  - reinforcement-learning
+  - model-compression
+  data_type:
+  - text
+has_online_experiment: true
+confidence: 0.85
